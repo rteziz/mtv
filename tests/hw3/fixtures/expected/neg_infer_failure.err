@@ -1,0 +1,2 @@
+error: cannot infer type of 'x' at 2:1
+error: use of undeclared 'missing' at 2:9

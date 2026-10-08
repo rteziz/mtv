@@ -1,0 +1,4 @@
+function f(a: array<array<int>>, b: array<array<int>>) returns r: bool {
+  r = a == b;
+  r = a != b;
+}

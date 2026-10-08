@@ -1,0 +1,3 @@
+function f(a: array<int>) returns r: int {
+a[0] = 3; r = a[0] + length(a);
+}

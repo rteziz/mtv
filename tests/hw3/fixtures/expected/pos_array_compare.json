@@ -1,0 +1,271 @@
+{
+  "type": "Program",
+  "span": {
+    "start": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    },
+    "end": {
+      "offset": 103,
+      "line": 5,
+      "col": 1
+    }
+  },
+  "functions": [
+    {
+      "type": "Function",
+      "span": {
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "col": 1
+        },
+        "end": {
+          "offset": 102,
+          "line": 4,
+          "col": 2
+        }
+      },
+      "name": "f",
+      "params": [
+        {
+          "type": "Binding",
+          "span": {
+            "start": {
+              "offset": 11,
+              "line": 1,
+              "col": 12
+            },
+            "end": {
+              "offset": 31,
+              "line": 1,
+              "col": 32
+            }
+          },
+          "name": "a",
+          "annotation": "array<array<int>>"
+        },
+        {
+          "type": "Binding",
+          "span": {
+            "start": {
+              "offset": 33,
+              "line": 1,
+              "col": 34
+            },
+            "end": {
+              "offset": 53,
+              "line": 1,
+              "col": 54
+            }
+          },
+          "name": "b",
+          "annotation": "array<array<int>>"
+        }
+      ],
+      "returns": {
+        "type": "Binding",
+        "span": {
+          "start": {
+            "offset": 63,
+            "line": 1,
+            "col": 64
+          },
+          "end": {
+            "offset": 70,
+            "line": 1,
+            "col": 71
+          }
+        },
+        "name": "r",
+        "annotation": "bool"
+      },
+      "requires": null,
+      "ensures": null,
+      "body": {
+        "type": "Block",
+        "span": {
+          "start": {
+            "offset": 71,
+            "line": 1,
+            "col": 72
+          },
+          "end": {
+            "offset": 102,
+            "line": 4,
+            "col": 2
+          }
+        },
+        "stmts": [
+          {
+            "type": "Assign",
+            "span": {
+              "start": {
+                "offset": 75,
+                "line": 2,
+                "col": 3
+              },
+              "end": {
+                "offset": 86,
+                "line": 2,
+                "col": 14
+              }
+            },
+            "target": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 75,
+                  "line": 2,
+                  "col": 3
+                },
+                "end": {
+                  "offset": 76,
+                  "line": 2,
+                  "col": 4
+                }
+              },
+              "name": "r",
+              "inferred_type": "bool"
+            },
+            "value": {
+              "type": "BinaryOp",
+              "span": {
+                "start": {
+                  "offset": 79,
+                  "line": 2,
+                  "col": 7
+                },
+                "end": {
+                  "offset": 85,
+                  "line": 2,
+                  "col": 13
+                }
+              },
+              "op": "==",
+              "left": {
+                "type": "Ident",
+                "span": {
+                  "start": {
+                    "offset": 79,
+                    "line": 2,
+                    "col": 7
+                  },
+                  "end": {
+                    "offset": 80,
+                    "line": 2,
+                    "col": 8
+                  }
+                },
+                "name": "a",
+                "inferred_type": "array<array<int>>"
+              },
+              "right": {
+                "type": "Ident",
+                "span": {
+                  "start": {
+                    "offset": 84,
+                    "line": 2,
+                    "col": 12
+                  },
+                  "end": {
+                    "offset": 85,
+                    "line": 2,
+                    "col": 13
+                  }
+                },
+                "name": "b",
+                "inferred_type": "array<array<int>>"
+              },
+              "inferred_type": "bool"
+            }
+          },
+          {
+            "type": "Assign",
+            "span": {
+              "start": {
+                "offset": 89,
+                "line": 3,
+                "col": 3
+              },
+              "end": {
+                "offset": 100,
+                "line": 3,
+                "col": 14
+              }
+            },
+            "target": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 89,
+                  "line": 3,
+                  "col": 3
+                },
+                "end": {
+                  "offset": 90,
+                  "line": 3,
+                  "col": 4
+                }
+              },
+              "name": "r",
+              "inferred_type": "bool"
+            },
+            "value": {
+              "type": "BinaryOp",
+              "span": {
+                "start": {
+                  "offset": 93,
+                  "line": 3,
+                  "col": 7
+                },
+                "end": {
+                  "offset": 99,
+                  "line": 3,
+                  "col": 13
+                }
+              },
+              "op": "!=",
+              "left": {
+                "type": "Ident",
+                "span": {
+                  "start": {
+                    "offset": 93,
+                    "line": 3,
+                    "col": 7
+                  },
+                  "end": {
+                    "offset": 94,
+                    "line": 3,
+                    "col": 8
+                  }
+                },
+                "name": "a",
+                "inferred_type": "array<array<int>>"
+              },
+              "right": {
+                "type": "Ident",
+                "span": {
+                  "start": {
+                    "offset": 98,
+                    "line": 3,
+                    "col": 12
+                  },
+                  "end": {
+                    "offset": 99,
+                    "line": 3,
+                    "col": 13
+                  }
+                },
+                "name": "b",
+                "inferred_type": "array<array<int>>"
+              },
+              "inferred_type": "bool"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

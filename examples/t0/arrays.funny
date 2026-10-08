@@ -1,0 +1,5 @@
+main(a: int[]) returns r: int[] {
+    b = a;
+    b[0] = 42;
+    r = b;
+}

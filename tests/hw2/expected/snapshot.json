@@ -1,0 +1,17 @@
+{
+  "type": "Program",
+  "functions": [{
+    "type": "Function", "name": "f", "params": ["x"], "returns": "r",
+    "requires": {"type": "BinaryOp", "op": ">", "left": {"type": "Ident", "name": "x"}, "right": {"type": "Int", "value": 0}},
+    "ensures": {"type": "BinaryOp", "op": ">", "left": {"type": "Ident", "name": "r"}, "right": {"type": "Int", "value": 0}},
+    "body": {"type": "Block", "stmts": [
+      {"type": "Assign", "target": {"type": "Ident", "name": "r"}, "value": {
+        "type": "BinaryOp", "op": "+", "left": {"type": "Ident", "name": "x"},
+        "right": {"type": "BinaryOp", "op": "*", "left": {"type": "Int", "value": 2}, "right": {"type": "Int", "value": 3}}
+      }},
+      {"type": "Assign", "target": {"type": "Ident", "name": "a"}, "value": {
+        "type": "ArrayUpdate", "base": {"type": "Ident", "name": "a"}, "index": {"type": "Int", "value": 0}, "value": {"type": "Ident", "name": "r"}
+      }}
+    ]}
+  }]
+}

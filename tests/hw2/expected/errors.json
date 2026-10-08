@@ -1,0 +1,68 @@
+[
+  {
+    "name": "empty",
+    "input": "",
+    "phase": "parser",
+    "found": "<EOF>",
+    "position": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    }
+  },
+  {
+    "name": "unclosed_params",
+    "input": "function f( returns r { }",
+    "phase": "parser",
+    "found": "returns",
+    "position": {
+      "offset": 12,
+      "line": 1,
+      "col": 13
+    }
+  },
+  {
+    "name": "missing_return",
+    "input": "function f() returns {}",
+    "phase": "parser",
+    "found": "{",
+    "position": {
+      "offset": 21,
+      "line": 1,
+      "col": 22
+    }
+  },
+  {
+    "name": "extra",
+    "input": "function f() returns r {} extra",
+    "phase": "parser",
+    "found": "extra",
+    "position": {
+      "offset": 26,
+      "line": 1,
+      "col": 27
+    }
+  },
+  {
+    "name": "unknown",
+    "input": "@",
+    "phase": "lexer",
+    "found": "@",
+    "position": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    }
+  },
+  {
+    "name": "unclosed_block",
+    "input": "function f() returns r {",
+    "phase": "parser",
+    "found": "<EOF>",
+    "position": {
+      "offset": 24,
+      "line": 1,
+      "col": 25
+    }
+  }
+]

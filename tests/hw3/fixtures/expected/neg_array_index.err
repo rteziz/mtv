@@ -1,0 +1,1 @@
+error: array index must be int: expected int, got bool at 2:7

@@ -1,0 +1,2 @@
+error: comparison: expected array<array<int>>, got array<array<bool>> at 2:7
+error: comparison: expected array<array<int>>, got array<array<bool>> at 3:7

@@ -1,0 +1,2 @@
+function a() returns r: int { r = b(); }
+function b() returns r: int { r = a(); }

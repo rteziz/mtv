@@ -1,0 +1,220 @@
+[
+  {
+    "name": "empty_string",
+    "input": "",
+    "expected_tokens": [],
+    "expected_error_positions": []
+  },
+  {
+    "name": "only_spaces",
+    "input": "    ",
+    "expected_tokens": [],
+    "expected_error_positions": []
+  },
+  {
+    "name": "only_tabs",
+    "input": "\t\t\t",
+    "expected_tokens": [],
+    "expected_error_positions": []
+  },
+  {
+    "name": "only_crlf",
+    "input": "\r\n\r\n",
+    "expected_tokens": [],
+    "expected_error_positions": []
+  },
+  {
+    "name": "mixed_whitespace",
+    "input": " \t\r\n \t ",
+    "expected_tokens": [],
+    "expected_error_positions": []
+  },
+  {
+    "name": "int_zero",
+    "input": "0",
+    "expected_tokens": [["INT", "0"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "int_double_zero_is_two_tokens",
+    "input": "00",
+    "expected_tokens": [["INT", "0"], ["INT", "0"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "int_zero_one_is_two_tokens",
+    "input": "01",
+    "expected_tokens": [["INT", "0"], ["INT", "1"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "int_normal",
+    "input": "123",
+    "expected_tokens": [["INT", "123"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "int_no_leading_zero_ok",
+    "input": "907",
+    "expected_tokens": [["INT", "907"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "ident_simple",
+    "input": "x",
+    "expected_tokens": [["IDENT", "x"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "ident_with_underscore",
+    "input": "_my_var_1",
+    "expected_tokens": [["IDENT", "_my_var_1"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "ident_leading_underscore_digits",
+    "input": "__2fast__",
+    "expected_tokens": [["IDENT", "__2fast__"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "ident_cannot_start_with_digit",
+    "input": "2fast",
+    "expected_tokens": [["INT", "2"], ["IDENT", "fast"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "keywords_all",
+    "input": "function returns while if else assert assume invariant length",
+    "expected_tokens": [
+      ["KW_FUNCTION", "function"],
+      ["KW_RETURNS", "returns"],
+      ["KW_WHILE", "while"],
+      ["KW_IF", "if"],
+      ["KW_ELSE", "else"],
+      ["KW_ASSERT", "assert"],
+      ["KW_ASSUME", "assume"],
+      ["KW_INVARIANT", "invariant"],
+      ["KW_LENGTH", "length"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "keyword_prefix_is_still_ident",
+    "input": "functions iffy lengths",
+    "expected_tokens": [
+      ["IDENT", "functions"],
+      ["IDENT", "iffy"],
+      ["IDENT", "lengths"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "delimiters",
+    "input": "()[]{},;",
+    "expected_tokens": [
+      ["LPAREN", "("], ["RPAREN", ")"],
+      ["LBRACKET", "["], ["RBRACKET", "]"],
+      ["LBRACE", "{"], ["RBRACE", "}"],
+      ["COMMA", ","], ["SEMI", ";"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "operators_all",
+    "input": "+ - * / == != <= >= < > =",
+    "expected_tokens": [
+      ["PLUS", "+"], ["MINUS", "-"], ["STAR", "*"], ["SLASH", "/"],
+      ["EQEQ", "=="], ["NEQ", "!="], ["LE", "<="], ["GE", ">="],
+      ["LT", "<"], ["GT", ">"], ["ASSIGN", "="]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "operators_no_spaces_maximal_munch",
+    "input": "===!=<=>=<>",
+    "expected_tokens": [
+      ["EQEQ", "=="], ["ASSIGN", "="], ["NEQ", "!="],
+      ["LE", "<="], ["GE", ">="], ["LT", "<"], ["GT", ">"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "comment_to_end_of_line",
+    "input": "x = 1; // this is a comment\ny = 2;",
+    "expected_tokens": [
+      ["IDENT", "x"], ["ASSIGN", "="], ["INT", "1"], ["SEMI", ";"],
+      ["IDENT", "y"], ["ASSIGN", "="], ["INT", "2"], ["SEMI", ";"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "comment_at_eof_no_newline",
+    "input": "x; // trailing comment, no newline",
+    "expected_tokens": [["IDENT", "x"], ["SEMI", ";"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "empty_comment",
+    "input": "//\nx",
+    "expected_tokens": [["IDENT", "x"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "slash_vs_comment",
+    "input": "a / b // comment",
+    "expected_tokens": [["IDENT", "a"], ["SLASH", "/"], ["IDENT", "b"]],
+    "expected_error_positions": []
+  },
+  {
+    "name": "full_function_snippet",
+    "input": "function max(a, b) returns (r) { if (a >= b) { r = a; } else { r = b; } assert r >= a; }",
+    "expected_tokens": [
+      ["KW_FUNCTION", "function"], ["IDENT", "max"], ["LPAREN", "("],
+      ["IDENT", "a"], ["COMMA", ","], ["IDENT", "b"], ["RPAREN", ")"],
+      ["KW_RETURNS", "returns"], ["LPAREN", "("], ["IDENT", "r"], ["RPAREN", ")"],
+      ["LBRACE", "{"],
+      ["KW_IF", "if"], ["LPAREN", "("], ["IDENT", "a"], ["GE", ">="], ["IDENT", "b"], ["RPAREN", ")"],
+      ["LBRACE", "{"], ["IDENT", "r"], ["ASSIGN", "="], ["IDENT", "a"], ["SEMI", ";"], ["RBRACE", "}"],
+      ["KW_ELSE", "else"],
+      ["LBRACE", "{"], ["IDENT", "r"], ["ASSIGN", "="], ["IDENT", "b"], ["SEMI", ";"], ["RBRACE", "}"],
+      ["KW_ASSERT", "assert"], ["IDENT", "r"], ["GE", ">="], ["IDENT", "a"], ["SEMI", ";"],
+      ["RBRACE", "}"]
+    ],
+    "expected_error_positions": []
+  },
+  {
+    "name": "non_ascii_hits_trap",
+    "input": "x = ф;",
+    "expected_tokens": [["IDENT", "x"], ["ASSIGN", "="], ["SEMI", ";"]],
+    "expected_error_positions": [4]
+  },
+  {
+    "name": "non_ascii_emoji",
+    "input": "y🙂",
+    "expected_tokens": [["IDENT", "y"]],
+    "expected_error_positions": [1]
+  },
+  {
+    "name": "unknown_symbol_at",
+    "input": "a @ b",
+    "expected_tokens": [["IDENT", "a"], ["IDENT", "b"]],
+    "expected_error_positions": [2]
+  },
+  {
+    "name": "unknown_symbol_dollar_and_backtick",
+    "input": "$x`",
+    "expected_tokens": [["IDENT", "x"]],
+    "expected_error_positions": [0, 2]
+  },
+  {
+    "name": "invariant_keyword_and_length",
+    "input": "invariant length(a) >= 0;",
+    "expected_tokens": [
+      ["KW_INVARIANT", "invariant"], ["KW_LENGTH", "length"],
+      ["LPAREN", "("], ["IDENT", "a"], ["RPAREN", ")"],
+      ["GE", ">="], ["INT", "0"], ["SEMI", ";"]
+    ],
+    "expected_error_positions": []
+  }
+]

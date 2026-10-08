@@ -1,0 +1,3 @@
+function f() returns r: int {
+var b: bool = not false and true or 1 == 2; if (b) { r = 1; } else { r = 0; }
+}

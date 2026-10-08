@@ -1,0 +1,373 @@
+{
+  "type": "Program",
+  "span": {
+    "start": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    },
+    "end": {
+      "offset": 96,
+      "line": 4,
+      "col": 1
+    }
+  },
+  "functions": [
+    {
+      "type": "Function",
+      "span": {
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "col": 1
+        },
+        "end": {
+          "offset": 95,
+          "line": 3,
+          "col": 2
+        }
+      },
+      "name": "f",
+      "params": [],
+      "returns": {
+        "type": "Binding",
+        "span": {
+          "start": {
+            "offset": 21,
+            "line": 1,
+            "col": 22
+          },
+          "end": {
+            "offset": 27,
+            "line": 1,
+            "col": 28
+          }
+        },
+        "name": "r",
+        "annotation": "int"
+      },
+      "requires": null,
+      "ensures": null,
+      "body": {
+        "type": "Block",
+        "span": {
+          "start": {
+            "offset": 28,
+            "line": 1,
+            "col": 29
+          },
+          "end": {
+            "offset": 95,
+            "line": 3,
+            "col": 2
+          }
+        },
+        "stmts": [
+          {
+            "type": "VarDecl",
+            "span": {
+              "start": {
+                "offset": 30,
+                "line": 2,
+                "col": 1
+              },
+              "end": {
+                "offset": 40,
+                "line": 2,
+                "col": 11
+              }
+            },
+            "name": "x",
+            "annotation": null,
+            "value": {
+              "type": "Int",
+              "span": {
+                "start": {
+                  "offset": 38,
+                  "line": 2,
+                  "col": 9
+                },
+                "end": {
+                  "offset": 39,
+                  "line": 2,
+                  "col": 10
+                }
+              },
+              "value": 3,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int"
+          },
+          {
+            "type": "While",
+            "span": {
+              "start": {
+                "offset": 41,
+                "line": 2,
+                "col": 12
+              },
+              "end": {
+                "offset": 86,
+                "line": 2,
+                "col": 57
+              }
+            },
+            "cond": {
+              "type": "BinaryOp",
+              "span": {
+                "start": {
+                  "offset": 48,
+                  "line": 2,
+                  "col": 19
+                },
+                "end": {
+                  "offset": 53,
+                  "line": 2,
+                  "col": 24
+                }
+              },
+              "op": ">",
+              "left": {
+                "type": "Ident",
+                "span": {
+                  "start": {
+                    "offset": 48,
+                    "line": 2,
+                    "col": 19
+                  },
+                  "end": {
+                    "offset": 49,
+                    "line": 2,
+                    "col": 20
+                  }
+                },
+                "name": "x",
+                "inferred_type": "int"
+              },
+              "right": {
+                "type": "Int",
+                "span": {
+                  "start": {
+                    "offset": 52,
+                    "line": 2,
+                    "col": 23
+                  },
+                  "end": {
+                    "offset": 53,
+                    "line": 2,
+                    "col": 24
+                  }
+                },
+                "value": 0,
+                "inferred_type": "int"
+              },
+              "inferred_type": "bool"
+            },
+            "invariants": [
+              {
+                "type": "BinaryOp",
+                "span": {
+                  "start": {
+                    "offset": 65,
+                    "line": 2,
+                    "col": 36
+                  },
+                  "end": {
+                    "offset": 71,
+                    "line": 2,
+                    "col": 42
+                  }
+                },
+                "op": ">=",
+                "left": {
+                  "type": "Ident",
+                  "span": {
+                    "start": {
+                      "offset": 65,
+                      "line": 2,
+                      "col": 36
+                    },
+                    "end": {
+                      "offset": 66,
+                      "line": 2,
+                      "col": 37
+                    }
+                  },
+                  "name": "x",
+                  "inferred_type": "int"
+                },
+                "right": {
+                  "type": "Int",
+                  "span": {
+                    "start": {
+                      "offset": 70,
+                      "line": 2,
+                      "col": 41
+                    },
+                    "end": {
+                      "offset": 71,
+                      "line": 2,
+                      "col": 42
+                    }
+                  },
+                  "value": 0,
+                  "inferred_type": "int"
+                },
+                "inferred_type": "bool"
+              }
+            ],
+            "body": {
+              "type": "Block",
+              "span": {
+                "start": {
+                  "offset": 72,
+                  "line": 2,
+                  "col": 43
+                },
+                "end": {
+                  "offset": 86,
+                  "line": 2,
+                  "col": 57
+                }
+              },
+              "stmts": [
+                {
+                  "type": "Assign",
+                  "span": {
+                    "start": {
+                      "offset": 74,
+                      "line": 2,
+                      "col": 45
+                    },
+                    "end": {
+                      "offset": 84,
+                      "line": 2,
+                      "col": 55
+                    }
+                  },
+                  "target": {
+                    "type": "Ident",
+                    "span": {
+                      "start": {
+                        "offset": 74,
+                        "line": 2,
+                        "col": 45
+                      },
+                      "end": {
+                        "offset": 75,
+                        "line": 2,
+                        "col": 46
+                      }
+                    },
+                    "name": "x",
+                    "inferred_type": "int"
+                  },
+                  "value": {
+                    "type": "BinaryOp",
+                    "span": {
+                      "start": {
+                        "offset": 78,
+                        "line": 2,
+                        "col": 49
+                      },
+                      "end": {
+                        "offset": 83,
+                        "line": 2,
+                        "col": 54
+                      }
+                    },
+                    "op": "-",
+                    "left": {
+                      "type": "Ident",
+                      "span": {
+                        "start": {
+                          "offset": 78,
+                          "line": 2,
+                          "col": 49
+                        },
+                        "end": {
+                          "offset": 79,
+                          "line": 2,
+                          "col": 50
+                        }
+                      },
+                      "name": "x",
+                      "inferred_type": "int"
+                    },
+                    "right": {
+                      "type": "Int",
+                      "span": {
+                        "start": {
+                          "offset": 82,
+                          "line": 2,
+                          "col": 53
+                        },
+                        "end": {
+                          "offset": 83,
+                          "line": 2,
+                          "col": 54
+                        }
+                      },
+                      "value": 1,
+                      "inferred_type": "int"
+                    },
+                    "inferred_type": "int"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "type": "Assign",
+            "span": {
+              "start": {
+                "offset": 87,
+                "line": 2,
+                "col": 58
+              },
+              "end": {
+                "offset": 93,
+                "line": 2,
+                "col": 64
+              }
+            },
+            "target": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 87,
+                  "line": 2,
+                  "col": 58
+                },
+                "end": {
+                  "offset": 88,
+                  "line": 2,
+                  "col": 59
+                }
+              },
+              "name": "r",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 91,
+                  "line": 2,
+                  "col": 62
+                },
+                "end": {
+                  "offset": 92,
+                  "line": 2,
+                  "col": 63
+                }
+              },
+              "name": "x",
+              "inferred_type": "int"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

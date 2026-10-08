@@ -1,0 +1,2 @@
+error: requires condition must be bool: expected bool, got int at 1:38
+error: ensures condition must be bool: expected bool, got int at 1:48

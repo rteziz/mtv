@@ -1,0 +1,3 @@
+function f(x: int, x: bool) returns r: int {
+r = 1;
+}

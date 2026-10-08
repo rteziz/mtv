@@ -1,0 +1,4 @@
+function g(a: int) returns r: int { r = a; }
+function f() returns r: int {
+r = g(true);
+}

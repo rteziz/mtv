@@ -1,0 +1,3 @@
+function f() returns r: int {
+var x = 1; { var y = x; { r = y; } }
+}

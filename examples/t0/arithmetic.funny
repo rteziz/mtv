@@ -1,0 +1,4 @@
+main(x: int) returns r: int {
+    a = 2 * 3;
+    r = x + a;
+}

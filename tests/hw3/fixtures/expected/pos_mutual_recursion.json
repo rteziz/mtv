@@ -1,0 +1,223 @@
+{
+  "type": "Program",
+  "span": {
+    "start": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    },
+    "end": {
+      "offset": 82,
+      "line": 3,
+      "col": 1
+    }
+  },
+  "functions": [
+    {
+      "type": "Function",
+      "span": {
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "col": 1
+        },
+        "end": {
+          "offset": 40,
+          "line": 1,
+          "col": 41
+        }
+      },
+      "name": "a",
+      "params": [],
+      "returns": {
+        "type": "Binding",
+        "span": {
+          "start": {
+            "offset": 21,
+            "line": 1,
+            "col": 22
+          },
+          "end": {
+            "offset": 27,
+            "line": 1,
+            "col": 28
+          }
+        },
+        "name": "r",
+        "annotation": "int"
+      },
+      "requires": null,
+      "ensures": null,
+      "body": {
+        "type": "Block",
+        "span": {
+          "start": {
+            "offset": 28,
+            "line": 1,
+            "col": 29
+          },
+          "end": {
+            "offset": 40,
+            "line": 1,
+            "col": 41
+          }
+        },
+        "stmts": [
+          {
+            "type": "Assign",
+            "span": {
+              "start": {
+                "offset": 30,
+                "line": 1,
+                "col": 31
+              },
+              "end": {
+                "offset": 38,
+                "line": 1,
+                "col": 39
+              }
+            },
+            "target": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 30,
+                  "line": 1,
+                  "col": 31
+                },
+                "end": {
+                  "offset": 31,
+                  "line": 1,
+                  "col": 32
+                }
+              },
+              "name": "r",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Call",
+              "span": {
+                "start": {
+                  "offset": 34,
+                  "line": 1,
+                  "col": 35
+                },
+                "end": {
+                  "offset": 37,
+                  "line": 1,
+                  "col": 38
+                }
+              },
+              "name": "b",
+              "args": [],
+              "inferred_type": "int"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Function",
+      "span": {
+        "start": {
+          "offset": 41,
+          "line": 2,
+          "col": 1
+        },
+        "end": {
+          "offset": 81,
+          "line": 2,
+          "col": 41
+        }
+      },
+      "name": "b",
+      "params": [],
+      "returns": {
+        "type": "Binding",
+        "span": {
+          "start": {
+            "offset": 62,
+            "line": 2,
+            "col": 22
+          },
+          "end": {
+            "offset": 68,
+            "line": 2,
+            "col": 28
+          }
+        },
+        "name": "r",
+        "annotation": "int"
+      },
+      "requires": null,
+      "ensures": null,
+      "body": {
+        "type": "Block",
+        "span": {
+          "start": {
+            "offset": 69,
+            "line": 2,
+            "col": 29
+          },
+          "end": {
+            "offset": 81,
+            "line": 2,
+            "col": 41
+          }
+        },
+        "stmts": [
+          {
+            "type": "Assign",
+            "span": {
+              "start": {
+                "offset": 71,
+                "line": 2,
+                "col": 31
+              },
+              "end": {
+                "offset": 79,
+                "line": 2,
+                "col": 39
+              }
+            },
+            "target": {
+              "type": "Ident",
+              "span": {
+                "start": {
+                  "offset": 71,
+                  "line": 2,
+                  "col": 31
+                },
+                "end": {
+                  "offset": 72,
+                  "line": 2,
+                  "col": 32
+                }
+              },
+              "name": "r",
+              "inferred_type": "int"
+            },
+            "value": {
+              "type": "Call",
+              "span": {
+                "start": {
+                  "offset": 75,
+                  "line": 2,
+                  "col": 35
+                },
+                "end": {
+                  "offset": 78,
+                  "line": 2,
+                  "col": 38
+                }
+              },
+              "name": "a",
+              "args": [],
+              "inferred_type": "int"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

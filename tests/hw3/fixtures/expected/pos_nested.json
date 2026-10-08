@@ -1,0 +1,223 @@
+{
+  "type": "Program",
+  "span": {
+    "start": {
+      "offset": 0,
+      "line": 1,
+      "col": 1
+    },
+    "end": {
+      "offset": 69,
+      "line": 4,
+      "col": 1
+    }
+  },
+  "functions": [
+    {
+      "type": "Function",
+      "span": {
+        "start": {
+          "offset": 0,
+          "line": 1,
+          "col": 1
+        },
+        "end": {
+          "offset": 68,
+          "line": 3,
+          "col": 2
+        }
+      },
+      "name": "f",
+      "params": [],
+      "returns": {
+        "type": "Binding",
+        "span": {
+          "start": {
+            "offset": 21,
+            "line": 1,
+            "col": 22
+          },
+          "end": {
+            "offset": 27,
+            "line": 1,
+            "col": 28
+          }
+        },
+        "name": "r",
+        "annotation": "int"
+      },
+      "requires": null,
+      "ensures": null,
+      "body": {
+        "type": "Block",
+        "span": {
+          "start": {
+            "offset": 28,
+            "line": 1,
+            "col": 29
+          },
+          "end": {
+            "offset": 68,
+            "line": 3,
+            "col": 2
+          }
+        },
+        "stmts": [
+          {
+            "type": "VarDecl",
+            "span": {
+              "start": {
+                "offset": 30,
+                "line": 2,
+                "col": 1
+              },
+              "end": {
+                "offset": 40,
+                "line": 2,
+                "col": 11
+              }
+            },
+            "name": "x",
+            "annotation": null,
+            "value": {
+              "type": "Int",
+              "span": {
+                "start": {
+                  "offset": 38,
+                  "line": 2,
+                  "col": 9
+                },
+                "end": {
+                  "offset": 39,
+                  "line": 2,
+                  "col": 10
+                }
+              },
+              "value": 1,
+              "inferred_type": "int"
+            },
+            "inferred_type": "int"
+          },
+          {
+            "type": "Block",
+            "span": {
+              "start": {
+                "offset": 41,
+                "line": 2,
+                "col": 12
+              },
+              "end": {
+                "offset": 66,
+                "line": 2,
+                "col": 37
+              }
+            },
+            "stmts": [
+              {
+                "type": "VarDecl",
+                "span": {
+                  "start": {
+                    "offset": 43,
+                    "line": 2,
+                    "col": 14
+                  },
+                  "end": {
+                    "offset": 53,
+                    "line": 2,
+                    "col": 24
+                  }
+                },
+                "name": "y",
+                "annotation": null,
+                "value": {
+                  "type": "Ident",
+                  "span": {
+                    "start": {
+                      "offset": 51,
+                      "line": 2,
+                      "col": 22
+                    },
+                    "end": {
+                      "offset": 52,
+                      "line": 2,
+                      "col": 23
+                    }
+                  },
+                  "name": "x",
+                  "inferred_type": "int"
+                },
+                "inferred_type": "int"
+              },
+              {
+                "type": "Block",
+                "span": {
+                  "start": {
+                    "offset": 54,
+                    "line": 2,
+                    "col": 25
+                  },
+                  "end": {
+                    "offset": 64,
+                    "line": 2,
+                    "col": 35
+                  }
+                },
+                "stmts": [
+                  {
+                    "type": "Assign",
+                    "span": {
+                      "start": {
+                        "offset": 56,
+                        "line": 2,
+                        "col": 27
+                      },
+                      "end": {
+                        "offset": 62,
+                        "line": 2,
+                        "col": 33
+                      }
+                    },
+                    "target": {
+                      "type": "Ident",
+                      "span": {
+                        "start": {
+                          "offset": 56,
+                          "line": 2,
+                          "col": 27
+                        },
+                        "end": {
+                          "offset": 57,
+                          "line": 2,
+                          "col": 28
+                        }
+                      },
+                      "name": "r",
+                      "inferred_type": "int"
+                    },
+                    "value": {
+                      "type": "Ident",
+                      "span": {
+                        "start": {
+                          "offset": 60,
+                          "line": 2,
+                          "col": 31
+                        },
+                        "end": {
+                          "offset": 61,
+                          "line": 2,
+                          "col": 32
+                        }
+                      },
+                      "name": "y",
+                      "inferred_type": "int"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
