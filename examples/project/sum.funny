@@ -1,0 +1,8 @@
+main(a: int[]) returns r: int {
+    i = 0;
+    r = 0;
+    while (i < length(a)) {
+        r = r + a[i];
+        i = i + 1;
+    }
+}

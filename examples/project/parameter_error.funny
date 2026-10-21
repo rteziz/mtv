@@ -1,0 +1,1 @@
+main(a: int[]) returns r: int { a[0] = 7; r = a[0]; }

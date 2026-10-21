@@ -1,0 +1,5 @@
+factorial(n: int) requires n >= 0 returns r: int {
+    if (n <= 1) { r = 1; }
+    else { r = n * factorial(n - 1); }
+}
+main(n: int) returns r: int { r = factorial(n); }

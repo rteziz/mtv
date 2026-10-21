@@ -1,0 +1,7 @@
+function update(a: array<int>, x: int) returns r: int
+requires length(a) > 0
+{
+    var b = a;
+    a[0] = x + 0;
+    r = a[0] + b[0];
+}

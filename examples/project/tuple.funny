@@ -1,0 +1,8 @@
+divide(a: int, b: int) returns q: int, r: int {
+    q = a / b;
+    r = a - q * b;
+}
+main(n: int) returns r: int {
+    (q, remainder) = divide(n, 3);
+    r = q * 10 + remainder;
+}

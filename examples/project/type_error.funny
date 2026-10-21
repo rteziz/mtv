@@ -1,0 +1,1 @@
+main() returns r: int { r = true; }

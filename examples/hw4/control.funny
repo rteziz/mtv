@@ -1,0 +1,13 @@
+function sum(n: int) returns r: int
+requires n >= 0
+ensures r >= 0
+{
+    r = 0;
+    var i = 0;
+    while (i < n) invariant i >= 0 {
+        if (i / 2 * 2 == i) { r = r + i; }
+        else { r = r + 1; }
+        i = i + 1;
+    }
+}
+function use(n: int) returns r: int { r = sum(n) + 0; }

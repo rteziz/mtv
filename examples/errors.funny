@@ -1,0 +1,7 @@
+function bad() returns r {
+    r = ;
+    assert true;
+    r == 2;
+    assume false;
+}
+function good() returns r { r = 3; }

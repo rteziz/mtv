@@ -1,0 +1,1 @@
+main(n: int) returns r: int { r = 100 / n; }

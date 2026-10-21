@@ -1,0 +1,21 @@
+function update(a, i, x) returns r
+requires i >= 0 and i < length(a)
+ensures r >= x
+{
+    assume x >= 0;
+    a[i] = x + 2 * 3;
+    r = a[i];
+    if (not r < 0) {
+        assert r >= x;
+    } else {
+        r = 0;
+    }
+    while (r < 10) invariant r >= 0 {
+        r = r + 1;
+    }
+    { assert true or false and false; }
+}
+
+function use(a) returns r {
+    r = update(a, 0, 1);
+}

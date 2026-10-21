@@ -1,0 +1,8 @@
+stats(a: int, b: int) returns sum: int, low: int, high: int {
+    sum = a + b;
+    if (a < b) { low = a; high = b; }
+    else { low = b; high = a; }
+}
+main(a: int, b: int) returns s: int, lo: int, hi: int {
+    s, lo, hi = stats(a, b);
+}

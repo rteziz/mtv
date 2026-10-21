@@ -1,0 +1,40 @@
+# Funny HW3: grammar extension; see contextual type constraints below.
+# One production per line; EPS = empty; EOF = end of input.
+program -> function functions EOF
+functions -> function functions | EPS
+function -> KW_FUNCTION IDENT LPAREN params RPAREN KW_RETURNS binding requires ensures block
+params -> binding params_tail | EPS
+params_tail -> COMMA binding params_tail | EPS
+requires -> KW_REQUIRES expr | EPS
+ensures -> KW_ENSURES expr | EPS
+block -> LBRACE statements RBRACE
+statements -> statement statements | EPS
+statement -> KW_VAR IDENT annotation ASSIGN expr SEMI | assignment SEMI | KW_IF LPAREN expr RPAREN block else_part | KW_WHILE LPAREN expr RPAREN invariants block | KW_ASSERT expr SEMI | KW_ASSUME expr SEMI | block
+else_part -> KW_ELSE block | EPS
+invariants -> KW_INVARIANT expr invariants | EPS
+assignment -> IDENT target_tail ASSIGN expr
+target_tail -> LBRACKET expr RBRACKET | EPS
+expr -> and_expr or_tail
+or_tail -> KW_OR and_expr or_tail | EPS
+and_expr -> not_expr and_tail
+and_tail -> KW_AND not_expr and_tail | EPS
+not_expr -> KW_NOT not_expr | cmp_expr
+cmp_expr -> add_expr cmp_tail
+cmp_tail -> cmp_op add_expr | EPS
+cmp_op -> EQEQ | NEQ | LT | LE | GT | GE
+add_expr -> mul_expr add_tail
+add_tail -> PLUS mul_expr add_tail | MINUS mul_expr add_tail | EPS
+mul_expr -> unary mul_tail
+mul_tail -> STAR unary mul_tail | SLASH unary mul_tail | EPS
+unary -> MINUS unary | primary
+primary -> INT | KW_TRUE | KW_FALSE | IDENT ident_tail | LPAREN expr RPAREN | KW_LENGTH LPAREN expr RPAREN
+ident_tail -> LBRACKET expr RBRACKET | LPAREN args RPAREN | EPS
+args -> expr args_tail | EPS
+args_tail -> COMMA expr args_tail | EPS
+
+binding -> IDENT annotation
+annotation -> COLON type_name | EPS
+type_name -> IDENT type_tail
+type_tail -> LT type_name GT | EPS
+# Context: int/bool have no type_tail; array requires <type_name>.
+# Semantic mode requires annotations for parameters and named result.

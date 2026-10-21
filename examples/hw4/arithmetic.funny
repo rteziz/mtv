@@ -1,0 +1,6 @@
+function f(x: int) returns r: int {
+    var a = 2 * 3;
+    var b = a * 1;
+    var unused = x + 0;
+    r = x + a + b;
+}

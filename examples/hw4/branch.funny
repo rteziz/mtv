@@ -1,0 +1,8 @@
+// f(x) is x + 12 for x > 0, otherwise 0
+function f(x: int) returns r: int {
+    var a = 2 * 3;
+    var b = a * 1;
+    r = x + a + b;
+    if (x > 0) { assert r > x; }
+    else { r = 0; }
+}

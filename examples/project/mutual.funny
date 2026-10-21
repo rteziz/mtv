@@ -1,0 +1,9 @@
+even(n: int) returns r: bool {
+    if (n == 0) { r = true; }
+    else { r = odd(n - 1); }
+}
+odd(n: int) returns r: bool {
+    if (n == 0) { r = false; }
+    else { r = even(n - 1); }
+}
+main(n: int) returns r: bool { r = even(n); }

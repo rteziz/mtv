@@ -1,0 +1,5 @@
+main(a: int[]) returns r: int uses b: int[] {
+    b = a;
+    b[0] = 99;
+    r = a[0] + b[0];
+}

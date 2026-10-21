@@ -1,0 +1,12 @@
+// Slide 14 adapted to Funny: var, explicit types and one named return value.
+// f(x) = int32(x + 12) for x > 0, otherwise 0.
+function f(x: int) returns r: int {
+    var a = 2 * 3;
+    var b = a * 1;
+    r = x + a + b;
+    if (x > 0) {
+        // r already contains the value returned by the slide's first return.
+    } else {
+        r = 0;
+    }
+}

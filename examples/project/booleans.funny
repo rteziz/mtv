@@ -1,0 +1,4 @@
+inside(x: int, low: int, high: int) returns r: bool {
+    r = x >= low and x <= high;
+}
+main(x: int) returns r: bool { r = inside(x, 1, 5) or x == 10; }

@@ -1,0 +1,5 @@
+main(n: int) returns r: int {
+    assert n > 0;
+    assume n < 100;
+    r = n + 1;
+}
