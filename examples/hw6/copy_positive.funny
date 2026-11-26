@@ -1,0 +1,19 @@
+// Arrays are values: return the updated buffer, not only its used length.
+// Full prefix and unchanged-tail specification: docs/hw6/REPORT.md, section 5.
+function copy_positive(a: array<int>, b: array<int>) returns r: array<int>
+requires length(a) <= 2147483647 and length(b) >= length(a) and length(b) <= 2147483647
+ensures length(r) == length(b)
+{
+    r = b;
+    var j = 0;
+    var i = 0;
+    while (i < length(a))
+    invariant j >= 0 and j <= i and i <= length(a)
+    {
+        if (a[i] > 0) {
+            r[j] = a[i];
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+}

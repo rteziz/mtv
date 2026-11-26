@@ -1,4 +1,4 @@
-# T1 checkpoint source files
+# FINAL checkpoint source files
 /*
 !/.gitignore
 !/README.md
@@ -17,12 +17,10 @@
 !/tests/
 !/examples/
 !/docs/
-/tests/hw6/
-/examples/hw5/
-/examples/hw6/
-/docs/hw5/
-/docs/hw6/
-/docs/final/
+!/check_project.py
+!/demo_project.py
+!/hw5/
+!/hw6/
 /study/
 /tmp/
 /output/

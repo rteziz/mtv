@@ -1,0 +1,13 @@
+// Full quantified specification: docs/hw6/REPORT.md, section 4.
+function minimum(a: array<int>) returns r: int
+requires length(a) > 0 and length(a) <= 2147483647
+{
+    r = a[0];
+    var i = 1;
+    while (i < length(a))
+    invariant i >= 1 and i <= length(a)
+    {
+        if (a[i] < r) { r = a[i]; }
+        i = i + 1;
+    }
+}

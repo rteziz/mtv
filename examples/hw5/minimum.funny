@@ -1,0 +1,10 @@
+function minimum(a: array<int>) returns r: int
+requires length(a) == 4
+{
+    r = a[0];
+    var i = 1;
+    while (i < length(a)) {
+        if (a[i] < r) { r = a[i]; }
+        i = i + 1;
+    }
+}

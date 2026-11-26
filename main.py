@@ -13,7 +13,7 @@ def dump(value):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description='Funny T1: frontend, IR and JVM')
+    parser = argparse.ArgumentParser(description='Funny HW1–HW6')
     sub = parser.add_subparsers(dest='command', required=True)
     for name in ('parse', 'semantic', 'ir'):
         p = sub.add_parser(name)
@@ -31,7 +31,7 @@ def main(argv=None):
             p.add_argument('--run', metavar='FUNCTION', help='execute IR function')
             p.add_argument('--args', default='[]', help='JSON array of function arguments')
             p.add_argument('--verify', action='store_true', help='compare execution before/after (requires --run)')
-    for name in ('test-ir', 'test-parser', 'test-semantic', 'test-panic', 'test', 'all'):
+    for name in ('test-hw6', 'test-ir', 'test-parser', 'test-semantic', 'test-panic', 'test', 'all'):
         sub.add_parser(name)
     for name in ('build', 'export', 'tokenize'):
         p = sub.add_parser(name)

@@ -1,0 +1,8 @@
+function max3(x: int, y: int, z: int) returns r: int
+requires true
+ensures r >= x and r >= y and r >= z and (r == x or r == y or r == z)
+{
+    r = x;
+    if (y > r) { r = y; }
+    if (z > r) { r = z; }
+}

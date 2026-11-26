@@ -1,0 +1,14 @@
+// Full specification and wp proof: docs/hw6/REPORT.md, section 3.
+function count(a: array<int>, x: int) returns r: int
+requires length(a) <= 2147483647
+ensures r >= 0 and r <= length(a)
+{
+    r = 0;
+    var i = 0;
+    while (i < length(a))
+    invariant i >= 0 and i <= length(a) and r >= 0 and r <= i
+    {
+        if (a[i] == x) { r = r + 1; }
+        i = i + 1;
+    }
+}

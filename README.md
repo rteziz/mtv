@@ -1,4 +1,4 @@
-# Funny — T1 — семантика, IR и JVM
+# Funny — финальный JVM-проект и HW1–HW6
 
 Python 3.7+, JDK 8+ в PATH. Команды выполняются из корня проекта.
 Режим HW: main.py; режим JVM-проекта: project.py; фронтенд T0: t0.py.
@@ -27,3 +27,14 @@ python3 project.py run examples/project/tuple.funny --args '[17]'
 но отдельного запуска на JVM 8 не было.
 
 Учебные материалы study/, временные файлы и результаты не включаются в Git.
+
+## Полная проверка
+
+```bash
+python3 check_project.py
+python3 hw5/run.py
+```
+
+Вторая команда требует Spin и C-компилятор. [Финальный отчёт](docs/final/REPORT.md),
+[HW5](hw5/README.md), [HW6](hw6/README.md), [карта тестов](tests/README.md).
+Отчёты лабораторных находятся в docs/hw1–hw6, по одному REPORT.md на работу.

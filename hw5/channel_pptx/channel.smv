@@ -1,0 +1,27 @@
+-- Source: HW5_proverka_modelej.pptx.txt, slides 14-15.
+-- Transition model copied from the presentation, without fixes.
+MODULE main
+VAR
+s : 0..3;
+r : 0..3;
+loss : boolean;
+ASSIGN
+init(s) := 0; init(r) := 0;
+next(s) := case
+s < 3 : {s, s+1}; TRUE : s; esac;
+next(r) := case
+s > r & !loss : r + 1; TRUE : r; esac;
+next(loss) := {TRUE, FALSE};
+
+-- Safety: never receive more messages than have been sent.
+LTLSPEC G (r <= s)
+-- Safety: at most two outstanding messages (FALSE in this model).
+LTLSPEC G !(s - r > 2)
+-- Liveness: after all sends, all messages eventually arrive.
+LTLSPEC G (s = 3 -> F (r = 3))
+-- Liveness: complete delivery occurs infinitely often.
+LTLSPEC G F (r = 3)
+-- CTL: all reachable states preserve the receive/send invariant.
+SPEC AG (r <= s)
+-- CTL: a complete-delivery path exists.
+SPEC EF (r = 3)
